@@ -4,7 +4,7 @@
 
 [直接下载 1.5 安装包](https://raw.githubusercontent.com/xyz270698-art/huanni-skills/main/v1.5/huanni-main-image-1-5.zip) · [安装和使用说明](./v1.5/) · [SHA-256 校验文件](./v1.5/SHA256SUMS)
 
-默认按方案 A 交付，标准全套每款 27 个文件。方形主图保留 JPG 和无损 PNG，3:4 竖版主图只交 JPG。每款商品文件夹小于 20 MB，另附整批 Windows 兼容 ZIP。打开商品文件夹即可看到六个分类，压缩包内的目录结构相同。
+默认按方案 A 交付，验收时可查看整页长图，正式交付每款标准全套 26 张。方形主图保留 JPG 和无损 PNG，3:4 竖版主图只交 JPG。每款商品文件夹小于 20 MB，另附整批 Windows 兼容 ZIP。商品文件夹和 ZIP 均保留五个正式分类，排除整页预览。
 
 ## 旧版 1.0
 
