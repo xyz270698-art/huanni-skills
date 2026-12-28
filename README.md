@@ -1,5 +1,7 @@
 # 浣泥一键出图
 
+茶器视频技能 · [浣泥导演v1.0 安装与使用](./video/v1.0/) · [下载视频技能包](https://raw.githubusercontent.com/xyz270698-art/huanni-skills/main/video/v1.0/huanni-video-director.zip)
+
 ## 最新版 1.5
 
 [直接下载 1.5 安装包](https://raw.githubusercontent.com/xyz270698-art/huanni-skills/main/v1.5/huanni-main-image-1-5.zip) · [安装和使用说明](./v1.5/) · [SHA-256 校验文件](./v1.5/SHA256SUMS)
